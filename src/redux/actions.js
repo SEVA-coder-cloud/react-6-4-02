@@ -19,3 +19,9 @@ export const toggleTask = (id) => {
         payload: id
     };
 };
+export const setFilter = (filter_text) => {
+  return {
+    type: "SET_FILTER",
+    payload: filter_text
+  };
+};
