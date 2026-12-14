@@ -1,6 +1,6 @@
-import { createStore } from "redux";
-import reducer from "./reducer";
+import taskReducer from "./taskSlice"
+import { configureStore } from "@reduxjs/toolkit";
 
-const store = createStore(reducer);
+const store = configureStore({ reducer: { tasks: taskReducer } });
 
 export default store;

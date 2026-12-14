@@ -25,7 +25,7 @@ function App() {
     }
 
    const filterTasks = () => {
-        return tasks.filter(task => {
+        return tasks.tasks.filter(task => {
             switch (filter) {
                 case "completed":
                     return task.completed;
